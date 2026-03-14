@@ -13,7 +13,7 @@
     "chain": "npm run validate && npm run index && npm run readme",
     "sync:all": "npm run sync:metadata && npm run chain",
     "catalog": "node tools/scripts/build-catalog.js",
-    "build": "npm run chain && npm run catalog",
+    "build": "node init && npm run chain && npm run catalog",
     "pr:preflight": "node tools/scripts/pr_preflight.js",
     "release:preflight": "node tools/scripts/release_workflow.js preflight",
     "release:prepare": "node tools/scripts/release_workflow.js prepare",
